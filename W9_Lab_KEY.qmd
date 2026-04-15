@@ -1,14 +1,16 @@
 ---
-title: "Lab Week 10 - Evaluating Experimental Data"
-subtitle: "PSY 150"
+title: "Lab Week 9 - Evaluating Experimental Data"
+subtitle: "PSY 150: KEY"
 author: "Instructor: Adam Garber"
 date: "`r Sys.Date()`"
-output: 
-    html_document
+format:
+  html:
+    theme: sketchy
+    css: styles.css
 ---
 
 ```{r setup, echo=FALSE, warning=FALSE, message=FALSE}
-knitr::opts_chunk$set(warning = FALSE, message = FALSE, eval=FALSE)
+knitr::opts_chunk$set(warning = FALSE, message = FALSE, eval=TRUE)
 ```
 
 ------------------------------------------------------------------------
@@ -32,11 +34,12 @@ knitr::opts_chunk$set(warning = FALSE, message = FALSE, eval=FALSE)
 
 library(tidyverse)
 library(here)
-library(janitor)
-library(jtools); library(sjPlot)  # Regression output
+library(cobalt)
 library(gt); library(gtsummary) # Tables 
+library(jtools); library(sjPlot)  # Regression output
 library(interactions); library(emmeans) # Plot interaction 
 library(praise); library(beepr) # Fun
+
 
 source("load_plot_functions.R")
 
@@ -46,10 +49,9 @@ source("load_plot_functions.R")
 
 ### What does it mean when a statistical model is said to be "unbiased"? 
 
-**Key idea:** When treatment is randomly assigned, the estimated average treatment effect is unbiased across multiple samples because the assigned groups should have no systematic bias (except chance variation).
+**Key idea:** When treatment is randomly assigned, the estimated treatment effect is unbiased *over the long run average* because the assigned groups should have no systematic bias.
 
-WEB LINK:
-https://drive.google.com/file/d/1wxSU-pvLdZ0MO-4ozgzbYwLFLNzKWQ9e/view?usp=sharing
+Link: [Unbiased Estimator Plot](https://drive.google.com/file/d/1wxSU-pvLdZ0MO-4ozgzbYwLFLNzKWQ9e/view?usp=sharing)
 
 ------------------------------------------------------------------------
 
@@ -245,7 +247,7 @@ Cimprich & Ronis (2003) *"An Environmental Intervention to Restore Attention in 
 Read in the simulated 'replication' data 
 ```{r}
 
-nature_data <- read_csv(here("data", "nature_simdata_Cimprich2003_v7.csv")) %>% 
+nature_data <- read_csv(here("data", "Simulate_Cimprich2003.csv")) %>% 
   mutate(
     time_point = factor(time_point, levels = c("before","after")), 
     nre_interv = factor(nre_interv, levels = c("control","treatment")))

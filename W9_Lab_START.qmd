@@ -1,5 +1,5 @@
 ---
-title: "Lab Week 10 - Evaluating Experimental Data"
+title: "Lab Week 9 - Evaluating Experimental Data"
 subtitle: "PSY 150"
 author: "Instructor: Adam Garber"
 date: "`r Sys.Date()`"
@@ -32,11 +32,12 @@ knitr::opts_chunk$set(warning = FALSE, message = FALSE, eval=FALSE)
 
 library(tidyverse)
 library(here)
-library(janitor)
+library(cobalt)
 library(jtools); library(sjPlot)  # Regression output
 library(gt); library(gtsummary) # Tables 
 library(interactions); library(emmeans) # Plot interaction 
 library(praise); library(beepr) # Fun
+
 
 source("load_plot_functions.R")
 
@@ -46,9 +47,9 @@ source("load_plot_functions.R")
 
 ### What does it mean when a statistical model is said to be "unbiased"? 
 
-**Key idea:** When treatment is randomly assigned, the estimated average treatment effect is unbiased across multiple samples because the assigned groups should have no systematic bias (except chance variation).
+**Key idea:** When treatment is randomly assigned, the estimated treatment effect is unbiased *over the long run average* because the assigned groups should have no systematic bias.
 
-WEB LINK:
+Link (Unbiased Estimator Plot):
 https://drive.google.com/file/d/1wxSU-pvLdZ0MO-4ozgzbYwLFLNzKWQ9e/view?usp=sharing
 
 ------------------------------------------------------------------------

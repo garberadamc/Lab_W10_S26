@@ -1,0 +1,21 @@
+timestamp,fav_number,sibling_number,wake_up_time,fav_season,pets,dominant_hand,birth_month,height,risk_pref,study_sound
+2026-02-09T15:23:48Z,7,1,7,Winter,No Pets,Right,December,64,High Risk,Music with lyrics
+2026-02-09T15:37:19Z,2,1,9,Summer,Pets,Right,April,68,Low Risk,Instrumental music
+2026-02-09T15:56:18Z,2,1,11,Summer,No Pets,Right,May,63,Low Risk,Instrumental music
+2026-02-09T16:21:27Z,8,1,10,Summer,Pets,Right,February,68,High Risk,No music
+2026-02-09T18:41:24Z,5,1,10,Spring,Pets,Right,February,59,High Risk,Instrumental music
+2026-02-09T19:27:47Z,2,4,10,Winter,Pets,Left,September,69,Low Risk,Instrumental music
+2026-02-09T19:49:10Z,7,0,9,Fall,Pets,Right,June,64,High Risk,"Ambient noise  (background sound, white noise)"
+2026-02-09T23:53:31Z,7,1,12,Winter,Pets,Right,June,64,High Risk,Instrumental music
+2026-02-10T09:08:34Z,5,2,9,Spring,Pets,Right,April,64,Low Risk,Music with lyrics
+2026-02-10T11:23:25Z,4,1,11,Fall,Pets,Right,May,62,Low Risk,Music with lyrics
+2026-02-10T11:52:18Z,2,1,8,Fall,Pets,Right,June,70,High Risk,Music with lyrics
+2026-02-10T13:58:54Z,10,4,9,Summer,Pets,Right,June,67,Low Risk,No music
+2026-02-10T16:13:49Z,8,5,8,Spring,Pets,Left,July,67,Low Risk,"Ambient noise  (background sound, white noise)"
+2026-02-10T17:42:32Z,4,1,6,Fall,Pets,Right,September,65,Low Risk,No music
+2026-02-10T18:07:17Z,8,3,8,Winter,Pets,Right,July,71,Low Risk,Music with lyrics
+2026-02-10T18:44:30Z,2,2,8,Winter,Pets,Right,April,64,Low Risk,Music with lyrics
+2026-02-10T19:02:49Z,7,2,11,Summer,Pets,Right,August,62,Low Risk,"Ambient noise  (background sound, white noise)"
+2026-02-10T21:11:38Z,8,3,10,Fall,Pets,Right,October,63,Low Risk,Music with lyrics
+2026-02-10T23:41:52Z,8,2,9,Spring,Pets,Right,August,62,Low Risk,Music with lyrics
+2026-02-11T07:53:00Z,4,1,6,Winter,Pets,Right,August,72,Low Risk,Music with lyrics

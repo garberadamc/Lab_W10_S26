@@ -1,5 +1,5 @@
 ---
-title: "Lab Week 9 - Evaluating Experimental Data"
+title: "Lab 9 - Evaluating Experimental Data"
 subtitle: "PSY 150"
 author: "Instructor: Adam Garber"
 date: "`r Sys.Date()`"
